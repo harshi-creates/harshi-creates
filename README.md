@@ -31,7 +31,7 @@ I'm a Computer Science Engineering student specializing in Artificial Intelligen
 - Contribute to open-source projects
 
 ✨ My Motto
-
+"Learn continuosly.Build fearlessly.Innovated endlessly."
 "Dream big, learn continuously, and build fearlessly."
 
 Thanks for visiting my profile! 💜
