@@ -1,16 +1,37 @@
-## Hi there 👋
+Hey there! 👋 I'm Harshitha
 
-<!--
-**harshi-creates/harshi-creates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 CSE AIML Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub space! ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+
+🌱 About Me
+
+- 🎓 CSE AIML Student
+- 🐍 Learning Python
+- ☕ Exploring Java
+- 🤖 Interested in AI & Machine Learning
+- 💡 Building projects and improving my skills
+- 🎯 Aspiring AI/ML Engineer
+
+🛠️ Skills & Technologies
+
+- Python
+- Java
+- Git & GitHub
+- Artificial Intelligence
+- Machine Learning
+
+🚀 Current Goals
+
+- Strengthen my programming fundamentals
+- Build real-world projects
+- Explore AI/ML technologies
+- Contribute to open-source projects
+
+✨ My Motto
+
+"Dream big, learn continuously, and build fearlessly."
+
+Thanks for visiting my profile! 💜
